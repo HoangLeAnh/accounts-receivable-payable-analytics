@@ -3,8 +3,7 @@
 
 Financial Analytics | ERP Data Integration | Business Intelligence
 
-💰 Receivables　|　💳 Payables　|　📅 Payment Performance
-
+💰　💳　📅 
 ---
 
 ## 1. Project Overview
