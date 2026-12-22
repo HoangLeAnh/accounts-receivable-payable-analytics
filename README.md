@@ -70,9 +70,26 @@ Financial metrics were reviewed and validated during development. The reporting 
 
 The dashboard supports multidimensional analysis across legal entities, counterparties, commodities, sales representatives and transaction categories.
 
+
 ## 6. Dashboard Preview
 
-Dashboard previews will be added following a confidentiality review.
+### Financial Overview
+
+Outstanding receivables, payables and overdue balances.
+
+![Financial Overview](financial-overview.jpg)
+
+### Debt Ageing
+
+Ageing distribution, overdue exposure and period comparisons.
+
+![Debt Ageing](debt-ageing.jpg)
+
+### Payment Performance
+
+Average payment days, payment terms and counterparty payment behavior.
+
+![Payment Performance](payment-performance.jpg)
 
 ## 7. Business Impact
 
@@ -82,6 +99,7 @@ Dashboard previews will be added following a confidentiality review.
 - Provided visibility into outstanding balances, overdue exposure and payment performance.
 - Served as a supplementary reference and cross-checking tool for quarterly and annual financial reviews.
 
+
 ## 8. Project Deliverables
 
 - Interactive AR & AP dashboards
@@ -89,5 +107,4 @@ Dashboard previews will be added following a confidentiality review.
 - Multidimensional financial analysis
 - Invoice-level financial monitoring
 
-Sample reports will be added following a confidentiality review.
-
+**[View Full AR & AP Report (PDF)](ar-ap-report.pdf)**
